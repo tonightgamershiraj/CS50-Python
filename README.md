@@ -10,35 +10,35 @@ CS50’s Introduction to Programming with Python is a Harvard University course 
 
 
 ├── Week 0  
-│   ├── Notes.txt  
-│   └── Practice Sets/  
+│   ├── notes/  
+│   └── practice-sets/  
 ├── Week 1  
-│   ├── Notes.txt  
-│   └── Practice Sets/  
+│   ├── notes/ 
+│   └── practice-sets/   
 ├── Week 2  
-│   ├── Notes.txt  
-│   └── Practice Sets/  
+│   ├── notes/  
+│   └── practice-sets/ 
 ├── Week 3  
-│   ├── Notes.txt  
-│   └── Practice Sets/  
+│   ├── notes/  
+│   └── practice-sets/   
 ├── Week 4  
-│   ├── Notes.txt  
-│   └── Practice Sets/  
+│   ├── notes/  
+│   └── practice-sets/   
 ├── Week 5  
-│   ├── Notes.txt  
-│   └── Practice Sets/  
+│   ├── notes/  
+│   └── practice-sets/   
 ├── Week 6  
-│   ├── Notes.txt  
-│   └── Practice Sets/  
+│   ├── notes/ 
+│   └── practice-sets/   
 ├── Week 7  
-│   ├── Notes.txt  
-│   └── Practice Sets/  
+│   ├── notes/  
+│   └── practice-sets/  
 ├── Week 8  
-│   ├── Notes.txt  
-│   └── Practice Sets/  
+│   ├── notes/  
+│   └── practice-sets/  
 ├── Week 9  
-│   ├── Notes.txt  
-│   └── Practice Sets/  
+│   ├── notes/ 
+│   └── practice-sets/   
 └── README.md
 
 ## Contents
