@@ -13,11 +13,11 @@ CS50’s Introduction to Programming with Python is a Harvard University course 
 │   ├── notes/  
 │   └── practice-sets/  
 ├── Week 1  
-│   ├── notes/ 
+│   ├── notes/  
 │   └── practice-sets/   
 ├── Week 2  
-│   ├── notes/  
-│   └── practice-sets/ 
+│   ├── notes/        
+│   └── practice-sets/  
 ├── Week 3  
 │   ├── notes/  
 │   └── practice-sets/   
@@ -28,7 +28,7 @@ CS50’s Introduction to Programming with Python is a Harvard University course 
 │   ├── notes/  
 │   └── practice-sets/   
 ├── Week 6  
-│   ├── notes/ 
+│   ├── notes/  
 │   └── practice-sets/   
 ├── Week 7  
 │   ├── notes/  
@@ -37,7 +37,7 @@ CS50’s Introduction to Programming with Python is a Harvard University course 
 │   ├── notes/  
 │   └── practice-sets/  
 ├── Week 9  
-│   ├── notes/ 
+│   ├── notes/  
 │   └── practice-sets/   
 └── README.md
 
