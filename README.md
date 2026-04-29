@@ -8,7 +8,7 @@ CS50’s Introduction to Programming with Python is a Harvard University course 
 
 ## Repository Structure
 
-.
+
 ├── Week 0  
 │   ├── Notes.txt  
 │   └── Practice Sets/  
